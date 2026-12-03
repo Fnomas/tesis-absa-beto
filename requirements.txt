@@ -1,0 +1,9 @@
+torch==2.7.1
+transformers==4.46.3
+scikit-learn==1.5.2
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.14.1
+matplotlib==3.9.2
+seaborn==0.13.2
+gdown==5.2.0

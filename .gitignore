@@ -1,0 +1,5 @@
+﻿venv_tesis/
+__pycache__/
+outputs/
+TRABAJO_TESIS/
+*.zip
